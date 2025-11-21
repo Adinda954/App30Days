@@ -1,0 +1,156 @@
+<resources>
+    <string name="app_name">F1Archive</string>
+    <string name="_30_days_of_being_text">30 Days of F1 Cars</string>
+    <string name="day_text">Car %1$s:</string>
+
+    <!-- Car 1: Maserati 250F -->
+    <string name="maserati_250f_title">Maserati 250F</string>
+    <string name="maserati_250f_desc">Salah satu mobil F1 pascaperang yang paling indah dan sukses, dikendarai oleh Juan Manuel Fangio untuk meraih gelar juara dunia.</string>
+    <string name="maserati_250f_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 2: Ferrari 500 -->
+    <string name="ferrari_500_title">Ferrari 500</string>
+    <string name="ferrari_500_desc">Mobil dominan yang mengantarkan Alberto Ascari meraih dua gelar juara dunia berturut-turut. Mobil ini memenangkan setiap balapan Grand Prix yang diikutinya dalam dua musim tersebut.</string>
+    <string name="ferrari_500_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 3: Lotus 49 -->
+    <string name="lotus_49_title">Lotus 49</string>
+    <string name="lotus_49_desc">Memperkenalkan mesin Ford Cosworth DFV yang legendaris, yang menjadi standar di F1 selama beberapa dekade. Inovasi mesin terintegrasi sebagai bagian struktural sasis.</string>
+    <string name="lotus_49_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 4: Tyrrell P34 -->
+    <string name="tyrrell_p34_title">Tyrrell P34</string>
+    <string name="tyrrell_p34_desc">Dikenal sebagai "mobil enam roda". Meskipun aneh, mobil ini kompetitif dan memenangkan satu Grand Prix.</string>
+    <string name="tyrrell_p34_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 5: Brabham BT46B "Fan Car" -->
+    <string name="brabham_bt46b_title">Brabham BT46B</string>
+    <string name="brabham_bt46b_desc">Begitu dominannya sehingga segera dilarang setelah memenangkan satu-satunya balapan yang diikutinya (GP Swedia 1978).</string>
+    <string name="brabham_bt46b_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 6: Williams FW14B -->
+    <string name="williams_fw14b_title">Williams FW14B</string>
+    <string name="williams_fw14b_desc">Salah satu mobil paling berteknologi maju, menampilkan suspensi aktif yang sangat efektif, mengantarkan Nigel Mansell meraih gelar juara dunia.</string>
+    <string name="williams_fw14b_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 7: McLaren MP44 -->
+    <string name="mclaren_mp44_title">McLaren MP4/4</string>
+    <string name="mclaren_mp44_desc">Mobil F1 paling dominan dalam sejarah satu musim, memenangkan 15 dari 16 balapan yang ada, dikendarai oleh Ayrton Senna dan Alain Prost.</string>
+    <string name="mclaren_mp44_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 8: Ferrari F2002 -->
+    <string name="ferrari_f2002_title">Ferrari F2002</string>
+    <string name="ferrari_f2002_desc">Salah satu mobil Michael Schumacher yang paling dominan, memenangkan 15 Grand Prix dan membantu Schumacher meraih gelar juara dunia kelimanya.</string>
+    <string name="ferrari_f2002_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 9: Brawn BGP 001 -->
+    <string name="brawn_bgp001_title">Brawn BGP 001</string>
+    <string name="brawn_bgp001_desc">Sebuah kisah dongeng di F1. Tim yang baru terbentuk ini mendominasi musim 2009 berkat inovasi double diffuser, mengantarkan Jenson Button menjadi juara dunia.</string>
+    <string name="brawn_bgp001_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 10: Red Bull RB9 -->
+    <string name="redbull_rb9_title">Red Bull RB9</string>
+    <string name="redbull_rb9_desc">Mobil yang sangat dominan di paruh kedua musim, memenangkan 13 balapan dan memberikan gelar juara dunia keempat berturut-turut bagi Sebastian Vettel.</string>
+    <string name="redbull_rb9_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 11: Mercedes W11 -->
+    <string name="mercedes_w11_title">Mercedes W11</string>
+    <string name="mercedes_w11_desc">Dianggap sebagai salah satu mobil F1 tercepat yang pernah dibuat, mendominasi musim 2020 dengan Lewis Hamilton.</string>
+    <string name="mercedes_w11_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 12: Red Bull RB18 -->
+    <string name="redbull_rb18_title">Red Bull RB18</string>
+    <string name="redbull_rb18_desc">Mobil pertama di era regulasi baru F1 2022, sangat efektif dan membawa Max Verstappen meraih gelar juara dunia keduanya.</string>
+    <string name="redbull_rb18_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 13: Red Bull RB19 -->
+    <string name="redbull_rb19_titlee">Red Bull RB19</string>
+    <string name="redbull_rb19_desc">Lebih dominan dari pendahulunya, memenangkan 21 dari 22 balapan dalam satu musim, menjadikannya mobil F1 paling sukses dalam satu musim dalam hal persentase kemenangan.</string>
+    <string name="redbull_rb19_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 14: Mercedes W13 -->
+    <string name="mercedes_w13_title">Mercedes W13</string>
+    <string name="mercedes_w13_desc">Tim Mercedes berjuang dengan masalah porpoising (mobil memantul) parah pada awal musim ini, namun berhasil meraih satu kemenangan.</string>
+    <string name="mercedes_w13_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 15: Ferrari F175 -->
+    <string name="ferrari_f175_title">Ferrari F175</string>
+    <string name="ferrari_f175_desc">Kompetitif di awal musim dengan kecepatan yang baik, tetapi performanya menurun akibat kelemahan strategi dan keandalan di pertengahan musim.</string>
+    <string name="ferrari_f175_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 16: McLaren MCL36 -->
+    <string name="mclaren_mcl36_title">McLaren MCL36</string>
+    <string name="mclaren_mcl36_desc">Menunjukkan performa yang solid di beberapa sirkuit, terutama di trek berkecepatan tinggi.</string>
+    <string name="mclaren_mcl36_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 17: Haas VF22 -->
+    <string name="haas_vf22_title">Haas VF-22</string>
+    <string name="haas_vf22_ref">Tim ini menunjukkan peningkatan performa yang signifikan dibandingkan tahun sebelumnya.</string>
+    <string name="haas_vf22_desc">Illustration: Generated concept art</string>
+
+    <!-- Car 18: Alpine A522 -->
+    <string name="alpine_a522_title">Alpine A522</string>
+    <string name="alpine_a522_desc">Menunjukkan keandalan dan kecepatan yang cukup baik untuk bertarung di papan tengah atas.</string>
+    <string name="alpine_a522_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 19: Aston Martin AMR22 -->
+    <string name="astonmartin_amr22_title">Aston Martin AMR22</string>
+    <string name="astonmartin_amr22_desc">Musim yang sulit bagi Aston Martin, dengan performa yang kurang memuaskan di awal musim.</string>
+    <string name="astonmartin_amr22_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 20: AlphaTauri AT03 -->
+    <string name="alphatauri_at03_title">AlphaTauri AT03</string>
+    <string name="alphatauri_at03_desc">Tim junior Red Bull ini berjuang dengan konsistensi sepanjang musim.</string>
+    <string name="alphatauri_at03_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 21: Alfa Romeo C42 -->
+    <string name="alfaromeo_c42_title">Alfa Romeo C42</string>
+    <string name="alfaromeo_c42_desc">Menunjukkan performa yang mengejutkan di awal musim, sering berada di posisi poin.</string>
+    <string name="alfaromeo_c42_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 22: Williams FW44 -->
+    <string name="williams_fw44_title">Williams FW44</string>
+    <string name="williams_fw44_desc">Tim legendaris ini masih berjuang untuk keluar dari dasar klasemen pada musim tersebut.</string>
+    <string name="williams_fw44_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 23: Red Bull RB20 -->
+    <string name="redbull_rb20_title">Red Bull RB20</string>
+    <string name="redbull_rb20_desc">Mobil musim 2024 yang meneruskan dominasi Red Bull, mengincar gelar juara dunia ketiga berturut-turut untuk Max Verstappen.</string>
+    <string name="redbull_rb20_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 24: Ferrari SF24 -->
+    <string name="ferrari_sf24_title">Ferrari SF-24</string>
+    <string name="ferrari_sf24_desc">Menunjukkan peningkatan stabilitas dan kecepatan dibandingkan SF-23, menjadi pesaing terdekat Red Bull.</string>
+    <string name="ferrari_sf24_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 25: Mercedes W15 -->
+    <string name="mercedes_w15_title">Mercedes W15</string>
+    <string name="mercedes_w15_ref">Upaya Mercedes untuk kembali ke puncak setelah dua tahun yang sulit, terlihat lebih kompetitif di paruh kedua musim.</string>
+    <string name="mercedes_w15_desc">Illustration: Generated concept art</string>
+
+    <!-- Car 26: McLaren MCL38 -->
+    <string name="mclaren_mcl38_title">McLaren MCL38</string>
+    <string name="mclaren_mcl38_desc">Menjadi salah satu mobil tercepat di grid dan secara konsisten menantang posisi teratas.</string>
+    <string name="mclaren_mcl38_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 27: Aston Martin AMR24 -->
+    <string name="astonmartin_amr24_title">Aston Martin AMR24</string>
+    <string name="astonmartin_amr24_desc">Menunjukkan performa yang solid, meskipun sedikit menurun dibandingkan awal musim 2023.</string>
+    <string name="astonmartin_amr24_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 28: Alpine A524 -->
+    <string name="alpine_a524_title">Alpine A524</string>
+    <string name="alpine_a524_desc">Musim yang penuh tantangan bagi tim Prancis ini, dengan awal yang lambat.</string>
+    <string name="alpine_a524_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 29: Williams FW46 -->
+    <string name="williams_fw46_title">Williams FW46</string>
+    <string name="williams_fw46_desc">Fokus pada peningkatan keandalan dan kecepatan untuk mengamankan poin lebih banyak.</string>
+    <string name="williams_fw46_ref">Illustration: Generated concept art</string>
+
+    <!-- Car 30: Haas VF24 -->
+    <string name="haas_vf24_title">Haas VF-24</string>
+    <string name="haas_vf24_desc">Menunjukkan performa yang lebih konsisten dibandingkan musim sebelumnya, bersaing di papan tengah.</string>
+    <string name="haas_vf24_ref">Illustration: Generated concept art</string>
+
+</resources>
